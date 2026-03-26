@@ -6,3 +6,9 @@ ProjectData/
 logs/
 *.user
 .DS_Store
+
+# Claude session files
+CLAUDE.md
+WORK_PACKAGES.md
+CHAT_SESSION_LOG_EN.md
+CHAT_SESSION_LOG_TH.md
