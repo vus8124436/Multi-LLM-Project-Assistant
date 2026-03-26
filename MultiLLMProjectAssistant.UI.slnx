@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/MultiLLMProjectAssistant.UI/MultiLLMProjectAssistant.UI.csproj" />
+  <Project Path="src/MultiLLMProjectAssistant.Core/MultiLLMProjectAssistant.Core.csproj" />
+</Solution>

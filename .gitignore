@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.enc
+ProjectData/
+logs/
+*.user
+.DS_Store
